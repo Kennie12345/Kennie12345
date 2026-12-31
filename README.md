@@ -6,14 +6,15 @@ I build practical AI tools and web apps for reflection and community.
 
 | Area | What I use |
 | --- | --- |
-| **Languages** | TypeScript, SQL (PL/pgSQL), Python |
-| **Web** | Next.js, React, Tailwind CSS, Radix UI, React Hook Form, Zod |
-| **Mobile** | React Native, Expo |
+| **Languages** | TypeScript, JavaScript, SQL (PL/pgSQL), Python, Swift for native iOS modules |
+| **Web** | Next.js, React, Tailwind CSS, shadcn/ui, Radix UI, React Hook Form, Zod, SWR, Redux Toolkit, Recharts, Leaflet |
+| **Mobile and desktop** | React Native, Expo, SQLite, Electron |
 | **Data and backend** | Supabase, Postgres, row-level security, Edge Functions |
 | **AI** | Claude API, OpenAI API including Realtime voice, Model Context Protocol (MCP) servers, Ollama for local models, GLiNER for entity recognition |
 | **Python services** | FastAPI, PyTorch, Hugging Face Transformers |
-| **Integrations** | Google Calendar, Twilio, Resend |
-| **Testing and operations** | Vitest, Playwright, Jest, GitHub Actions, Vercel, Sentry |
+| **3D** | Blender scripting in Python, Filament |
+| **Integrations** | Google Calendar, Stripe, Airwallex, Twilio, Resend, Notion |
+| **Testing and operations** | Vitest, Playwright, Puppeteer, Jest, GitHub Actions, Vercel, Sentry |
 
 ## Public projects
 
