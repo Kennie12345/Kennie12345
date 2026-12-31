@@ -20,7 +20,7 @@ I build practical AI tools and web apps for reflection and community.
 
 | Area | Services I have integrated |
 | --- | --- |
-| **Google** | Calendar, Gmail, Drive, Docs, Sheets, Tasks, Places, Analytics 4 |
+| **Google** | Calendar, Gmail, Drive, Sheets, Tasks, Places, Analytics 4 |
 | **Microsoft and Apple** | Microsoft Graph, Entra ID, iCloud Calendar (CalDAV) |
 | **Payments** | Stripe, Airwallex, Tyro Health |
 | **CRM and content** | HubSpot, Notion, Instagram |
