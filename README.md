@@ -12,6 +12,7 @@ I build practical AI tools and web apps for reflection and community.
 | **Data and backend** | Supabase, Postgres, row-level security, Edge Functions |
 | **AI** | Claude API, OpenAI API including Realtime voice, Model Context Protocol (MCP) servers, Ollama for local models, GLiNER for entity recognition |
 | **Python services** | FastAPI, PyTorch, Hugging Face Transformers |
+| **Web3** | Solidity, Ethers.js |
 | **3D** | Blender scripting in Python, Filament |
 | **Integrations** | Google Calendar, Stripe, Airwallex, Twilio, Resend, Notion |
 | **Testing and operations** | Vitest, Playwright, Puppeteer, Jest, GitHub Actions, Vercel, Sentry |
